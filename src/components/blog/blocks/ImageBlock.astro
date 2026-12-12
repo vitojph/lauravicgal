@@ -1,4 +1,6 @@
 ---
+import OptimizedImage from '../../common/OptimizedImage.astro';
+
 interface Props {
   image: string;
   alt?: string;
@@ -10,6 +12,13 @@ const { image, alt, caption, postTitle } = Astro.props;
 ---
 
 <figure>
-  <img src={image} alt={alt || postTitle} loading="lazy" />
+  <OptimizedImage
+    src={image}
+    alt={alt || postTitle}
+    widths={[480, 800, 1200]}
+    sizes="(max-width: 768px) 100vw, 768px"
+    loading="lazy"
+    class="w-full h-auto"
+  />
   {caption && <figcaption>{caption}</figcaption>}
 </figure>

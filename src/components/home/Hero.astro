@@ -1,5 +1,6 @@
 ---
 import Button from '../common/Button.astro';
+import OptimizedImage from '../common/OptimizedImage.astro';
 import { translations, type Language } from '../../i18n/translations';
 
 interface Props {
@@ -41,7 +42,15 @@ const t = translations.home;
       <!-- Hero Image Placeholder -->
       <div class="relative">
         <div class="aspect-[4/5] rounded-2xl shadow-2xl overflow-hidden">
-          <img src="/images/color-samples.jpg" alt="Watercolor artwork by Laura Vicente" class="w-full h-full object-cover" />
+          <OptimizedImage
+            src="/images/color-samples.jpg"
+            alt="Watercolor artwork by Laura Vicente"
+            widths={[480, 768, 1080]}
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            loading="eager"
+            fetchpriority="high"
+            class="w-full h-full object-cover"
+          />
         </div>
         <!-- Decorative frame -->
         <div class="absolute -inset-4 border-2 border-terracotta-200 rounded-2xl -z-10"></div>

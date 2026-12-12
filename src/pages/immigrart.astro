@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/common/Header.astro';
 import Footer from '../components/common/Footer.astro';
 import Button from '../components/common/Button.astro';
+import OptimizedImage from '../components/common/OptimizedImage.astro';
 import { translations } from '../i18n/translations';
 
 const t = translations.immigrart;
@@ -125,7 +126,14 @@ const stories = [
               <>
                 {story.image ? (
                   <div class="aspect-[4/3] overflow-hidden">
-                    <img src={story.image} alt={story.name} class="w-full h-full object-cover" />
+                    <OptimizedImage
+                      src={story.image}
+                      alt={story.name}
+                      widths={[400, 720]}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      loading="lazy"
+                      class="w-full h-full object-cover"
+                    />
                   </div>
                 ) : (
                   <div class="aspect-[4/3] bg-warm-100"></div>

@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/common/Header.astro';
 import Footer from '../components/common/Footer.astro';
 import Button from '../components/common/Button.astro';
+import OptimizedImage from '../components/common/OptimizedImage.astro';
 import { getCollection } from 'astro:content';
 import { translations } from '../i18n/translations';
 
@@ -134,11 +135,13 @@ const colorMap = ['terracotta', 'gold', 'sage'];
         <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-4">
           {workshopHighlights.map((highlight) => (
             <div class="aspect-square rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
-              <img
+              <OptimizedImage
                 src={highlight.src}
                 alt={highlight.alt}
-                class="w-full h-full object-cover"
+                widths={[320, 640]}
+                sizes="(max-width: 768px) 50vw, (max-width: 1280px) 33vw, 20vw"
                 loading="lazy"
+                class="w-full h-full object-cover"
               />
             </div>
           ))}

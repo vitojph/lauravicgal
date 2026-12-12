@@ -5,6 +5,7 @@ import Footer from '../components/common/Footer.astro';
 import Hero from '../components/home/Hero.astro';
 import ServicesPreview from '../components/home/ServicesPreview.astro';
 import Button from '../components/common/Button.astro';
+import OptimizedImage from '../components/common/OptimizedImage.astro';
 import Testimonials from '../components/home/Testimonials.astro';
 import { translations } from '../i18n/translations';
 
@@ -37,19 +38,47 @@ const t = translations;
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
           <!-- Position 1 -->
           <div class="aspect-square rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer">
-            <img src="/images/laura-lv-alley.jpg" alt="Ceremony in Las Vegas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-lv-alley.jpg"
+              alt="Ceremony in Las Vegas"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
           </div>
           <!-- Position 2 -->
           <div class="aspect-square rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer">
-            <img src="/images/workshop-table.jpg" alt="Workshop table" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/workshop-table.jpg"
+              alt="Workshop table"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
           </div>
           <!-- Position 3 -->
           <div class="aspect-square rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer">
-            <img src="/images/laura-paintaing.jpg" alt="Laura painting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-paintaing.jpg"
+              alt="Laura painting"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
           </div>
           <!-- Position 4 -->
           <div class="aspect-square rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer">
-            <img src="/images/laura-arnic-workshop.png" alt="Laura Arnic workshop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-arnic-workshop.png"
+              alt="Laura Arnic workshop"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
           </div>
         </div>
 
