@@ -60,15 +60,15 @@ const processSteps = [
       <div class="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <h1 class="text-warm-900">
           <span data-lang="en">{t.pageTitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageTitle.es}</span>
+          <span data-lang="es">{t.pageTitle.es}</span>
         </h1>
         <p class="mt-2 text-xl text-terracotta-500 font-medium">
           <span data-lang="en">{t.pageSubtitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageSubtitle.es}</span>
+          <span data-lang="es">{t.pageSubtitle.es}</span>
         </p>
         <p class="mt-6 text-lg text-warm-600 max-w-2xl mx-auto">
           <span data-lang="en">{t.intro.en}</span>
-          <span data-lang="es" class="hidden">{t.intro.es}</span>
+          <span data-lang="es">{t.intro.es}</span>
         </p>
       </div>
     </section>
@@ -79,25 +79,28 @@ const processSteps = [
         <div class="text-center mb-12">
           <h2>
             <span data-lang="en">{t.pricingTitle.en}</span>
-            <span data-lang="es" class="hidden">{t.pricingTitle.es}</span>
+            <span data-lang="es">{t.pricingTitle.es}</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
 
         <div class="bg-warm-50 rounded-2xl overflow-hidden border border-warm-200">
-          <div class="grid grid-cols-3 bg-warm-100 border-b border-warm-200 py-4 px-6 font-semibold text-warm-800">
+          <div class="grid grid-cols-2 sm:grid-cols-3 bg-warm-100 border-b border-warm-200 py-4 px-6 font-semibold text-warm-800">
             <div>
               <span data-lang="en">{common.size.en}</span>
-              <span data-lang="es" class="hidden">{common.size.es}</span>
+              <span data-lang="es">{common.size.es}</span>
             </div>
-            <div class="text-center text-warm-600 text-sm hidden sm:block">Metric</div>
+            <div class="text-center text-warm-600 text-sm hidden sm:block">
+              <span data-lang="en">{common.metric.en}</span>
+              <span data-lang="es">{common.metric.es}</span>
+            </div>
             <div class="text-right">
               <span data-lang="en">{common.price.en}</span>
-              <span data-lang="es" class="hidden">{common.price.es}</span>
+              <span data-lang="es">{common.price.es}</span>
             </div>
           </div>
           {pricing.map((item, index) => (
-            <div class={`grid grid-cols-3 py-4 px-6 ${index !== pricing.length - 1 ? 'border-b border-warm-200' : ''}`}>
+            <div class={`grid grid-cols-2 sm:grid-cols-3 py-4 px-6 ${index !== pricing.length - 1 ? 'border-b border-warm-200' : ''}`}>
               <div class="font-medium text-warm-900">{item.size}</div>
               <div class="text-center text-warm-500 text-sm hidden sm:block">{item.sizeMetric}</div>
               <div class="text-right">
@@ -109,7 +112,7 @@ const processSteps = [
 
         <p class="mt-4 text-sm text-warm-500 text-center">
           <span data-lang="en">* Custom sizes available upon request. Prices include domestic shipping.</span>
-          <span data-lang="es" class="hidden">* Tamanos personalizados disponibles bajo pedido. Los precios incluyen envio domestico.</span>
+          <span data-lang="es">* Tamaños personalizados disponibles bajo pedido. Los precios incluyen envío doméstico.</span>
         </p>
       </div>
     </section>
@@ -120,7 +123,7 @@ const processSteps = [
         <div class="text-center mb-12">
           <h2>
             <span data-lang="en">{t.processTitle.en}</span>
-            <span data-lang="es" class="hidden">{t.processTitle.es}</span>
+            <span data-lang="es">{t.processTitle.es}</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
@@ -138,11 +141,11 @@ const processSteps = [
               </div>
               <h3 class="mt-4 text-lg font-semibold text-warm-900">
                 <span data-lang="en">{step.title.en}</span>
-                <span data-lang="es" class="hidden">{step.title.es}</span>
+                <span data-lang="es">{step.title.es}</span>
               </h3>
               <p class="mt-2 text-warm-600 text-sm">
                 <span data-lang="en">{step.desc.en}</span>
-                <span data-lang="es" class="hidden">{step.desc.es}</span>
+                <span data-lang="es">{step.desc.es}</span>
               </p>
             </div>
           ))}
@@ -156,7 +159,7 @@ const processSteps = [
         <div class="text-center mb-12">
           <h2>
             <span data-lang="en">{t.faqTitle.en}</span>
-            <span data-lang="es" class="hidden">{t.faqTitle.es}</span>
+            <span data-lang="es">{t.faqTitle.es}</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
@@ -164,7 +167,7 @@ const processSteps = [
         <div data-lang="en">
           <FAQAccordion items={faqItemsEn} />
         </div>
-        <div data-lang="es" class="hidden">
+        <div data-lang="es">
           <FAQAccordion items={faqItemsEs} />
         </div>
       </div>
@@ -175,16 +178,16 @@ const processSteps = [
       <div class="container-narrow mx-auto text-center">
         <h2 class="text-white text-3xl md:text-4xl font-serif">
           <span data-lang="en">Ready to Commission Your Artwork?</span>
-          <span data-lang="es" class="hidden">Listo para Encargar tu Obra de Arte?</span>
+          <span data-lang="es">¿Listo para Encargar tu Obra de Arte?</span>
         </h2>
         <p class="mt-4 text-terracotta-100 text-lg max-w-2xl mx-auto">
           <span data-lang="en">Send me your photos and ideas, and let's create something beautiful together!</span>
-          <span data-lang="es" class="hidden">Enviame tus fotos e ideas, y creemos algo hermoso juntos!</span>
+          <span data-lang="es">¡Envíame tus fotos e ideas, y creemos algo hermoso juntos!</span>
         </p>
         <div class="mt-8">
           <Button href="/contact" variant="outline" size="lg" class="border-white text-white hover:bg-white hover:text-terracotta-600">
             <span data-lang="en">{common.getInTouch.en}</span>
-            <span data-lang="es" class="hidden">{common.getInTouch.es}</span>
+            <span data-lang="es">{common.getInTouch.es}</span>
           </Button>
         </div>
       </div>
@@ -193,19 +196,3 @@ const processSteps = [
 
   <Footer lang="en" />
 </Layout>
-
-<script>
-  function initLanguage() {
-    const lang = localStorage.getItem('lang') || 'en';
-    document.querySelectorAll('[data-lang]').forEach((el) => {
-      const elLang = el.getAttribute('data-lang');
-      if (elLang === lang) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-  }
-  initLanguage();
-  document.addEventListener('astro:page-load', initLanguage);
-</script>

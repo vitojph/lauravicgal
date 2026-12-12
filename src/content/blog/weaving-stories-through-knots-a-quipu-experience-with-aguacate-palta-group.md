@@ -1,7 +1,7 @@
 ---
 title: "Weaving Stories Through Knots: A Quipu Experience with Aguacate Palta Group"
 titleEs: "Tejiendo historias: una experiencia con quipus en Aguacate Palta Group"
-date: 1906-03-27
+date: 2026-03-27
 description: A hands-on cultural workshop where participants explored the Inca
   quipu system by creating personal narrative pieces using knots, cords, and
   color as a form of storytelling.

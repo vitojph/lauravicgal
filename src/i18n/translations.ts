@@ -25,6 +25,8 @@ export const translations = {
     features: { en: 'Features', es: 'Características' },
     price: { en: 'Price', es: 'Precio' },
     size: { en: 'Size', es: 'Tamaño' },
+    metric: { en: 'Metric', es: 'Métrico' },
+    mostPopular: { en: 'Most Popular', es: 'Más Popular' },
     allRightsReserved: { en: 'All rights reserved', es: 'Todos los derechos reservados' },
   },
 

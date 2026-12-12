@@ -26,14 +26,14 @@ const common = translations.common;
 <div
   class={`relative rounded-2xl p-8 ${
     featured
-      ? 'bg-gradient-to-br from-terracotta-500 to-terracotta-600 text-white shadow-xl scale-105 z-10'
+      ? 'bg-gradient-to-br from-terracotta-500 to-terracotta-600 text-white shadow-xl md:scale-105 z-10'
       : 'bg-white border-2 border-warm-200 hover:border-terracotta-300'
   } transition-all duration-300`}
 >
   {featured && (
     <div class="absolute -top-4 left-1/2 -translate-x-1/2">
       <span class="bg-gold-500 text-white text-sm font-medium px-4 py-1 rounded-full shadow-md">
-        Most Popular
+        {common.mostPopular[lang]}
       </span>
     </div>
   )}
