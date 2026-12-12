@@ -39,7 +39,7 @@ const quickLinks = [
 
       <!-- Quick Links -->
       <div>
-        <h3 class="text-lg font-semibold text-white mb-4">{t.footer.quickLinks[lang]}</h3>
+        <h2 class="text-lg font-semibold text-white mb-4">{t.footer.quickLinks[lang]}</h2>
         <ul class="space-y-3">
           {quickLinks.map((link) => (
             <li>
@@ -56,7 +56,7 @@ const quickLinks = [
 
       <!-- Contact -->
       <div>
-        <h3 class="text-lg font-semibold text-white mb-4">{t.footer.connect[lang]}</h3>
+        <h2 class="text-lg font-semibold text-white mb-4">{t.footer.connect[lang]}</h2>
         <ul class="space-y-3 text-warm-400">
           <li>
             <a
@@ -76,7 +76,7 @@ const quickLinks = [
               +1 (201) 677-2927
             </a>
           </li>
-          <li class="text-warm-500">
+          <li class="text-warm-400">
             {t.contact.location[lang]}
           </li>
         </ul>
@@ -86,14 +86,14 @@ const quickLinks = [
     <!-- Bottom bar -->
     <div class="mt-12 pt-8 border-t border-warm-800">
       <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-        <p class="text-warm-500 text-sm">
+        <p class="text-warm-400 text-sm">
           &copy; {currentYear} Laura Vicente. {t.common.allRightsReserved[lang]}.
         </p>
-        <div class="flex items-center gap-4 text-warm-500 text-sm">
+        <div class="flex items-center gap-4 text-warm-400 text-sm">
           <a href="/about" class="hover:text-terracotta-400 transition-colors">
             {t.nav.about[lang]}
           </a>
-          <span class="text-warm-700">|</span>
+          <span class="text-warm-600" aria-hidden="true">|</span>
           <a href="/contact" class="hover:text-terracotta-400 transition-colors">
             {t.nav.contact[lang]}
           </a>
