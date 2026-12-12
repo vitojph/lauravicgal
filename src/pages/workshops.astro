@@ -37,7 +37,7 @@ const colorMap = ['terracotta', 'gold', 'sage'];
 >
   <Header lang="en" />
 
-  <main class="flex-grow">
+  <main id="main-content" tabindex="-1" class="flex-grow">
     <!-- Hero Section -->
     <section class="relative py-20 md:py-32 watercolor-bg overflow-hidden">
       <div class="absolute inset-0">
@@ -84,10 +84,10 @@ const colorMap = ['terracotta', 'gold', 'sage'];
                   </svg>
                 </div>
 
-                <h3 class="text-xl font-serif font-semibold text-warm-900 mb-3">
+                <h2 class="text-xl font-serif font-semibold text-warm-900 mb-3">
                   <span data-lang="en">{workshop.data.title}</span>
                   <span data-lang="es" class="hidden">{workshop.data.titleEs}</span>
-                </h3>
+                </h2>
 
                 <p class="text-warm-600 mb-6">
                   <span data-lang="en">{workshop.data.description}</span>

@@ -9,7 +9,7 @@ type Block =
   | { type: 'heading'; level: 'h2' | 'h3'; text: string }
   | { type: 'text'; text: string }
   | { type: 'image'; image: string; alt?: string; caption?: string }
-  | { type: 'image-row'; images: { image: string }[]; caption?: string }
+  | { type: 'image-row'; images: { image: string; alt?: string }[]; caption?: string }
   | { type: 'quote'; text: string; attribution?: string };
 
 interface Props {

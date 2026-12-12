@@ -2,7 +2,7 @@
 import OptimizedImage from '../../common/OptimizedImage.astro';
 
 interface Props {
-  images: { image: string }[];
+  images: { image: string; alt?: string }[];
   caption?: string;
   postTitle: string;
 }
@@ -15,7 +15,7 @@ const { images, caption, postTitle } = Astro.props;
     {images.map((item) => (
       <OptimizedImage
         src={item.image}
-        alt={postTitle}
+        alt={item.alt || postTitle}
         widths={[320, 640]}
         sizes="(max-width: 768px) 50vw, 384px"
         loading="lazy"

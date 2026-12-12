@@ -23,7 +23,7 @@ draft: false
 blocks:
   - type: text
     text: |-
-      ### ✨ Spring Watercolor Experience 🌸
+      ## ✨ Spring Watercolor Experience 🌸
 
       I’m delighted to invite you to a special evening experience designed to help you slow down, explore watercolor, and reconnect with your creativity in a meaningful way.
 
@@ -31,13 +31,13 @@ blocks:
 
       No previous experience is needed. This is a beginner-friendly journey where there’s no pressure and no perfection—only the joy of expressing yourself through color, water, and gentle guidance.
 
-      ### ✨ What to Expect
+      ## ✨ What to Expect
 
       Each session is thoughtfully designed to offer both creative learning and human connection:
 
       🍷 You’re also welcome to bring your favorite drink—wine, tea, or something non-alcoholic—and turn the experience into your own creative ritual.
 
-      ### 📍 Event Details
+      ## 📍 Event Details
 
       **Location:** Little Linguists y Mas, Hoboken
 
@@ -47,7 +47,7 @@ blocks:
 
       **Group Size:** Limited to 10–12 participants to ensure a personalized experience
 
-      ### 🎟️ Investment
+      ## 🎟️ Investment
 
       $50 for the full experience (all materials included)
 

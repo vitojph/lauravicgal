@@ -24,7 +24,7 @@ const formatDateEs = (date: Date) =>
 >
   <Header lang="en" />
 
-  <main class="flex-grow">
+  <main id="main-content" tabindex="-1" class="flex-grow">
     <!-- Hero -->
     <section class="relative py-20 md:py-32 watercolor-bg overflow-hidden">
       <div class="absolute inset-0">
@@ -60,14 +60,14 @@ const formatDateEs = (date: Date) =>
               <article class="group">
                 <a href={`/blog/${post.id.replace(/\.md$/, '')}`} class="block rounded-2xl border border-warm-200 overflow-hidden hover:border-terracotta-300 hover:shadow-lg transition-all duration-300">
                   {post.data.image && (
-                    <div class="aspect-[21/9] overflow-hidden">
+                    <div class="aspect-[16/10] bg-warm-100 overflow-hidden flex items-center justify-center">
                       <OptimizedImage
                         src={post.data.image}
                         alt={post.data.title}
                         widths={[480, 800, 1200]}
                         sizes="(max-width: 768px) 100vw, 896px"
                         loading={index === 0 ? 'eager' : 'lazy'}
-                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                       />
                     </div>
                   )}

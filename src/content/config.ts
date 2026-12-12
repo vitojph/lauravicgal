@@ -49,7 +49,7 @@ const imageBlock = z.object({
 });
 const imageRowBlock = z.object({
   type: z.literal('image-row'),
-  images: z.array(z.object({ image: z.string() })).min(2).max(3),
+  images: z.array(z.object({ image: z.string(), alt: z.string().optional() })).min(2).max(3),
   caption: z.string().optional(),
 });
 const quoteBlock = z.object({
