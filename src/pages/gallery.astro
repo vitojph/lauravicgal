@@ -28,11 +28,11 @@ const common = translations.common;
       <div class="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <h1 class="text-warm-900">
           <span data-lang="en">{t.pageTitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageTitle.es}</span>
+          <span data-lang="es">{t.pageTitle.es}</span>
         </h1>
         <p class="mt-4 text-xl text-warm-600 max-w-2xl mx-auto">
           <span data-lang="en">{t.pageSubtitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageSubtitle.es}</span>
+          <span data-lang="es">{t.pageSubtitle.es}</span>
         </p>
       </div>
     </section>
@@ -41,6 +41,12 @@ const common = translations.common;
     <section class="section-padding bg-white">
       <div class="container-wide mx-auto">
         <ImageGallery showFilters={true} />
+        <div data-lang="en">
+          <ImageGallery lang="en" showFilters={true} />
+        </div>
+        <div data-lang="es">
+          <ImageGallery lang="es" showFilters={true} />
+        </div>
       </div>
     </section>
 
@@ -49,20 +55,20 @@ const common = translations.common;
       <div class="container-narrow mx-auto text-center">
         <h2 class="text-warm-900">
           <span data-lang="en">Love What You See?</span>
-          <span data-lang="es" class="hidden">Te Gusta lo que Ves?</span>
+          <span data-lang="es">¿Te Gusta lo que Ves?</span>
         </h2>
         <p class="mt-4 text-warm-600 max-w-2xl mx-auto">
           <span data-lang="en">I'd love to create a custom piece just for you. Commission a painting of your loved ones, pets, or favorite places.</span>
-          <span data-lang="es" class="hidden">Me encantaría crear una pieza personalizada solo para ti. Encarga una pintura de tus seres queridos, mascotas o lugares favoritos.</span>
+          <span data-lang="es">Me encantaría crear una pieza personalizada solo para ti. Encarga una pintura de tus seres queridos, mascotas o lugares favoritos.</span>
         </p>
         <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
           <Button href="/commissions" variant="primary">
             <span data-lang="en">Commission Artwork</span>
-            <span data-lang="es" class="hidden">Encargar Arte</span>
+            <span data-lang="es">Encargar Arte</span>
           </Button>
           <Button href="/contact" variant="outline">
             <span data-lang="en">{common.getInTouch.en}</span>
-            <span data-lang="es" class="hidden">{common.getInTouch.es}</span>
+            <span data-lang="es">{common.getInTouch.es}</span>
           </Button>
         </div>
       </div>
@@ -72,19 +78,3 @@ const common = translations.common;
   <Footer lang="en" />
   <Lightbox />
 </Layout>
-
-<script>
-  function initLanguage() {
-    const lang = localStorage.getItem('lang') || 'en';
-    document.querySelectorAll('[data-lang]').forEach((el) => {
-      const elLang = el.getAttribute('data-lang');
-      if (elLang === lang) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-  }
-  initLanguage();
-  document.addEventListener('astro:page-load', initLanguage);
-</script>

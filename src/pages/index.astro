@@ -30,7 +30,7 @@ const t = translations;
         <div class="text-center mb-12">
           <h2 class="text-warm-900">
             <span data-lang="en">{t.home.featuredWork.en}</span>
-            <span data-lang="es" class="hidden">{t.home.featuredWork.es}</span>
+            <span data-lang="es">{t.home.featuredWork.es}</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
@@ -138,7 +138,7 @@ const t = translations;
         <div class="text-center mt-10">
           <Button href="/gallery" variant="outline">
             <span data-lang="en">{t.common.viewGallery.en}</span>
-            <span data-lang="es" class="hidden">{t.common.viewGallery.es}</span>
+            <span data-lang="es">{t.common.viewGallery.es}</span>
           </Button>
         </div>
       </div>
@@ -151,16 +151,16 @@ const t = translations;
       <div class="container-narrow mx-auto text-center">
         <h2 class="text-white text-3xl md:text-4xl font-serif">
           <span data-lang="en">Let's Create Something Beautiful Together</span>
-          <span data-lang="es" class="hidden">Creemos Algo Hermoso Juntos</span>
+          <span data-lang="es">Creemos Algo Hermoso Juntos</span>
         </h2>
         <p class="mt-4 text-terracotta-100 text-lg max-w-2xl mx-auto">
           <span data-lang="en">Whether you're looking for custom artwork, a meaningful ceremony, or a creative workshop experience, I'd love to hear from you.</span>
-          <span data-lang="es" class="hidden">Ya sea que busques arte personalizado, una ceremonia significativa o una experiencia creativa en un taller, me encantaría saber de ti.</span>
+          <span data-lang="es">Ya sea que busques arte personalizado, una ceremonia significativa o una experiencia creativa en un taller, me encantaría saber de ti.</span>
         </p>
         <div class="mt-8">
           <Button href="/contact" variant="outline" size="lg" class="border-white text-white hover:bg-white hover:text-terracotta-600">
             <span data-lang="en">{t.common.getInTouch.en}</span>
-            <span data-lang="es" class="hidden">{t.common.getInTouch.es}</span>
+            <span data-lang="es">{t.common.getInTouch.es}</span>
           </Button>
         </div>
       </div>
@@ -170,21 +170,3 @@ const t = translations;
   <Footer lang="en" />
   <Lightbox />
 </Layout>
-
-<script>
-  function initLanguage() {
-    const lang = localStorage.getItem('lang') || 'en';
-    document.querySelectorAll('[data-lang]').forEach((el) => {
-      const elLang = el.getAttribute('data-lang');
-      if (elLang === lang) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-  }
-
-  initLanguage();
-  document.addEventListener('astro:page-load', initLanguage);
-  window.addEventListener('languagechange', initLanguage);
-</script>

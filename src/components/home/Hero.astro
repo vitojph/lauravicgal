@@ -24,17 +24,21 @@ const t = translations.home;
       <!-- Text Content -->
       <div class="text-center lg:text-left">
         <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif font-semibold text-warm-900 leading-tight">
-          {t.heroTitle[lang]}
+          <span data-lang="en">{t.heroTitle.en}</span>
+          <span data-lang="es">{t.heroTitle.es}</span>
         </h1>
         <p class="mt-6 text-xl md:text-2xl text-warm-600 max-w-2xl mx-auto lg:mx-0">
-          {t.heroSubtitle[lang]}
+          <span data-lang="en">{t.heroSubtitle.en}</span>
+          <span data-lang="es">{t.heroSubtitle.es}</span>
         </p>
         <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
           <Button href="/gallery" variant="primary" size="lg">
-            {translations.common.viewGallery[lang]}
+            <span data-lang="en">{translations.common.viewGallery.en}</span>
+            <span data-lang="es">{translations.common.viewGallery.es}</span>
           </Button>
           <Button href="/contact" variant="outline" size="lg">
-            {translations.common.getInTouch[lang]}
+            <span data-lang="en">{translations.common.getInTouch.en}</span>
+            <span data-lang="es">{translations.common.getInTouch.es}</span>
           </Button>
         </div>
       </div>

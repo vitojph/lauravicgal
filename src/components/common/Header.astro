@@ -22,29 +22,39 @@ const navItems = [
   { href: '/contact', label: nav.contact },
 ];
 
-const currentPath = Astro.url.pathname;
+const normalizePath = (path: string) =>
+  path.length > 1 ? path.replace(/\/+$/, '') : path;
+
+const currentPath = normalizePath(Astro.url.pathname);
+
+const isActive = (href: string) => {
+  const target = normalizePath(href);
+  if (target === '/') return currentPath === '/';
+  return currentPath === target || currentPath.startsWith(`${target}/`);
+};
 ---
 
 <header class="sticky top-0 z-50 bg-warm-50/95 backdrop-blur-sm border-b border-warm-200">
   <nav class="container-wide mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-16 md:h-20">
       <!-- Logo -->
-      <a href="/" class="flex items-center gap-2">
-        <span class="font-script text-2xl md:text-3xl text-terracotta-500">Laura Vicente</span>
+      <a href="/" class="flex items-center gap-2 shrink-0">
+        <span class="font-script text-2xl md:text-3xl text-terracotta-500 whitespace-nowrap">Laura Vicente</span>
       </a>
 
       <!-- Desktop Navigation -->
-      <div class="hidden lg:flex items-center gap-1">
+      <div class="hidden lg:flex items-center gap-0.5 xl:gap-1">
         {navItems.map((item) => (
           <a
             href={item.href}
-            class={`px-3 py-2 text-sm font-medium rounded-lg transition-colors ${
-              currentPath === item.href
+            class={`px-2 xl:px-3 py-2 text-sm font-medium rounded-lg transition-colors whitespace-nowrap ${
+              isActive(item.href)
                 ? 'text-terracotta-600 bg-terracotta-50'
                 : 'text-warm-700 hover:text-terracotta-600 hover:bg-warm-100'
             }`}
           >
-            {item.label[lang]}
+            <span data-lang="en">{item.label.en}</span>
+            <span data-lang="es">{item.label.es}</span>
           </a>
         ))}
       </div>
@@ -88,12 +98,13 @@ const currentPath = Astro.url.pathname;
           <a
             href={item.href}
             class={`px-3 py-2.5 text-base font-medium rounded-lg transition-colors ${
-              currentPath === item.href
+              isActive(item.href)
                 ? 'text-terracotta-600 bg-terracotta-50'
                 : 'text-warm-700 hover:text-terracotta-600 hover:bg-warm-100'
             }`}
           >
-            {item.label[lang]}
+            <span data-lang="en">{item.label.en}</span>
+            <span data-lang="es">{item.label.es}</span>
           </a>
         ))}
       </div>

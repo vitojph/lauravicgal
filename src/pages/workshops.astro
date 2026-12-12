@@ -48,19 +48,19 @@ const colorMap = ['terracotta', 'gold', 'sage'];
       <div class="container-narrow mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
         <h1 class="text-warm-900">
           <span data-lang="en">{t.pageTitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageTitle.es}</span>
+          <span data-lang="es">{t.pageTitle.es}</span>
         </h1>
         <p class="mt-2 text-xl text-terracotta-500 font-medium">
           <span data-lang="en">{t.pageSubtitle.en}</span>
-          <span data-lang="es" class="hidden">{t.pageSubtitle.es}</span>
+          <span data-lang="es">{t.pageSubtitle.es}</span>
         </p>
         <p class="mt-6 text-lg text-warm-600 max-w-2xl mx-auto">
           <span data-lang="en">{t.intro.en}</span>
-          <span data-lang="es" class="hidden">{t.intro.es}</span>
+          <span data-lang="es">{t.intro.es}</span>
         </p>
         <p class="mt-4 text-lg text-warm-600 max-w-2xl mx-auto">
           <span data-lang="en">{t.introSecondary.en}</span>
-          <span data-lang="es" class="hidden">{t.introSecondary.es}</span>
+          <span data-lang="es">{t.introSecondary.es}</span>
         </p>
       </div>
     </section>
@@ -86,12 +86,12 @@ const colorMap = ['terracotta', 'gold', 'sage'];
 
                 <h2 class="text-xl font-serif font-semibold text-warm-900 mb-3">
                   <span data-lang="en">{workshop.data.title}</span>
-                  <span data-lang="es" class="hidden">{workshop.data.titleEs}</span>
+                  <span data-lang="es">{workshop.data.titleEs}</span>
                 </h2>
 
                 <p class="text-warm-600 mb-6">
                   <span data-lang="en">{workshop.data.description}</span>
-                  <span data-lang="es" class="hidden">{workshop.data.descriptionEs}</span>
+                  <span data-lang="es">{workshop.data.descriptionEs}</span>
                 </p>
 
                 <ul class="space-y-2 mb-6" data-lang="en">
@@ -104,7 +104,7 @@ const colorMap = ['terracotta', 'gold', 'sage'];
                     </li>
                   ))}
                 </ul>
-                <ul class="space-y-2 mb-6 hidden" data-lang="es">
+                <ul class="space-y-2 mb-6" data-lang="es">
                   {workshop.data.detailsEs.map((detail) => (
                     <li class="flex items-start gap-2 text-sm text-warm-700">
                       <svg class={`w-4 h-4 mt-0.5 flex-shrink-0 ${iconColor}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -127,7 +127,7 @@ const colorMap = ['terracotta', 'gold', 'sage'];
         <div class="text-center mb-12">
           <h2>
             <span data-lang="en">Past Workshop Highlights</span>
-            <span data-lang="es" class="hidden">Momentos de Talleres Pasados</span>
+            <span data-lang="es">Momentos de Talleres Pasados</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
@@ -154,16 +154,16 @@ const colorMap = ['terracotta', 'gold', 'sage'];
       <div class="container-narrow mx-auto text-center">
         <h2 class="text-white text-3xl md:text-4xl font-serif">
           <span data-lang="en">{t.bookWorkshop.en}</span>
-          <span data-lang="es" class="hidden">{t.bookWorkshop.es}</span>
+          <span data-lang="es">{t.bookWorkshop.es}</span>
         </h2>
         <p class="mt-4 text-sage-100 text-lg max-w-2xl mx-auto">
           <span data-lang="en">Let's plan a creative experience for your team, party, or group. Custom themes and packages available!</span>
-          <span data-lang="es" class="hidden">Planifiquemos una experiencia creativa para tu equipo, fiesta o grupo. Temas y paquetes personalizados disponibles!</span>
+          <span data-lang="es">Planifiquemos una experiencia creativa para tu equipo, fiesta o grupo. ¡Temas y paquetes personalizados disponibles!</span>
         </p>
         <div class="mt-8">
           <Button href="/contact" variant="outline" size="lg" class="border-white text-white hover:bg-white hover:text-sage-600">
             <span data-lang="en">{common.getInTouch.en}</span>
-            <span data-lang="es" class="hidden">{common.getInTouch.es}</span>
+            <span data-lang="es">{common.getInTouch.es}</span>
           </Button>
         </div>
       </div>
@@ -172,19 +172,3 @@ const colorMap = ['terracotta', 'gold', 'sage'];
 
   <Footer lang="en" />
 </Layout>
-
-<script>
-  function initLanguage() {
-    const lang = localStorage.getItem('lang') || 'en';
-    document.querySelectorAll('[data-lang]').forEach((el) => {
-      const elLang = el.getAttribute('data-lang');
-      if (elLang === lang) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-  }
-  initLanguage();
-  document.addEventListener('astro:page-load', initLanguage);
-</script>
