@@ -8,9 +8,9 @@
   --color-terracotta-200: #f9d5cb;
   --color-terracotta-300: #f3b8a6;
   --color-terracotta-400: #e89478;
-  --color-terracotta-500: #d08066;
-  --color-terracotta-600: #b8644a;
-  --color-terracotta-700: #9a4f3c;
+  --color-terracotta-500: #ad4f33;
+  --color-terracotta-600: #954027;
+  --color-terracotta-700: #7c331e;
   --color-terracotta-800: #7f4235;
   --color-terracotta-900: #693a30;
   --color-terracotta-950: #381c16;
@@ -32,9 +32,9 @@
   --color-gold-200: #f2de95;
   --color-gold-300: #eaca5f;
   --color-gold-400: #e4b636;
-  --color-gold-500: #c99a2e;
-  --color-gold-600: #b37921;
-  --color-gold-700: #94581f;
+  --color-gold-500: #8f640d;
+  --color-gold-600: #785209;
+  --color-gold-700: #634207;
   --color-gold-800: #7a4620;
   --color-gold-900: #673b1f;
   --color-gold-950: #3c1e0d;
@@ -66,6 +66,10 @@
 
   body {
     @apply font-sans text-warm-800 bg-warm-50 antialiased;
+  }
+
+  body:has(dialog[open]) {
+    overflow: hidden;
   }
 
   h1, h2, h3, h4, h5, h6 {

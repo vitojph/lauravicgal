@@ -22,7 +22,7 @@ blocks:
 
       Today, she feels more open and kind. She has learned that everyone makes mistakes, and that starting over is rarely easy. Instead of judging others, she believes in supporting them. Sometimes, she says, a hug can say everything that words cannot.
 
-      ### Finding a new sense of belonging
+      ## Finding a new sense of belonging
 
       New York has introduced Anastasiia to something she had not experienced in quite the same way before: being surrounded by people from all over the world.
 
@@ -38,7 +38,7 @@ blocks:
 
       There is something powerful in that uncertainty. Not knowing exactly where you are going does not mean you are lost. Sometimes, it simply means that your story is still being written.
 
-      ### Two chapters, one story
+      ## Two chapters, one story
 
       For ImmigrART, I wanted to capture this space between what was and what is becoming.
 

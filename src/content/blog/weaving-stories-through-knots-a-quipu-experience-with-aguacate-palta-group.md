@@ -20,7 +20,7 @@ blocks:
 
       This is where our journey began.
 
-      ### From History to Hands
+      ## From History to Hands
 
       Rather than approaching quipus only as an artifact of the past, I wanted participants to experience them as a *living medium*. Something that could still hold meaning today.
 
@@ -37,7 +37,7 @@ blocks:
       Knots became decisions.
       Colors became emotions.
 
-      ### A Language Beyond Words
+      ## A Language Beyond Words
 
       What unfolded in the room was quiet, focused, and deeply human.
 
@@ -51,7 +51,7 @@ blocks:
 
       We don’t always need words to tell our stories.
 
-      ### Why This Matters Today
+      ## Why This Matters Today
 
       In a fast-paced, hyper-digital world, we rarely pause to connect with materials, with process, or even with ourselves.
 
@@ -65,7 +65,7 @@ blocks:
 
       And perhaps, they still can be.
 
-      ### Closing the Circle
+      ## Closing the Circle
 
       By the end of the session, each person held a piece that was both simple and deeply personal.
 
