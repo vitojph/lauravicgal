@@ -186,3 +186,9 @@
 .prose hr {
   @apply border-warm-200 my-10;
 }
+
+/* CSS-driven language switching via html[data-lang] */
+html:not([data-lang="es"]) [data-lang="es"],
+html[data-lang="es"] [data-lang="en"] {
+  display: none;
+}

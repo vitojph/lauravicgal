@@ -12,12 +12,12 @@ const t = translations;
 const currentYear = new Date().getFullYear();
 
 const quickLinks = [
-  { href: '/events', label: t.nav.ceremonies[lang] },
-  { href: '/workshops', label: t.nav.workshops[lang] },
-  { href: '/commissions', label: t.nav.commissions[lang] },
-  { href: '/gallery', label: t.nav.gallery[lang] },
-  { href: '/blog', label: t.nav.blog[lang] },
-  { href: '/immigrart', label: t.nav.immigrart[lang] },
+  { href: '/events', label: t.nav.ceremonies },
+  { href: '/workshops', label: t.nav.workshops },
+  { href: '/commissions', label: t.nav.commissions },
+  { href: '/gallery', label: t.nav.gallery },
+  { href: '/blog', label: t.nav.blog },
+  { href: '/immigrart', label: t.nav.immigrart },
 ];
 ---
 
@@ -30,7 +30,8 @@ const quickLinks = [
           <span class="font-script text-3xl text-terracotta-400">Laura Vicente</span>
         </a>
         <p class="mt-4 text-warm-400 max-w-md">
-          {t.footer.tagline[lang]}
+          <span data-lang="en">{t.footer.tagline.en}</span>
+          <span data-lang="es">{t.footer.tagline.es}</span>
         </p>
         <div class="mt-6">
           <SocialLinks class="[&_a]:text-warm-400 [&_a:hover]:text-terracotta-400" />
@@ -39,7 +40,10 @@ const quickLinks = [
 
       <!-- Quick Links -->
       <div>
-        <h3 class="text-lg font-semibold text-white mb-4">{t.footer.quickLinks[lang]}</h3>
+        <h3 class="text-lg font-semibold text-white mb-4">
+          <span data-lang="en">{t.footer.quickLinks.en}</span>
+          <span data-lang="es">{t.footer.quickLinks.es}</span>
+        </h3>
         <ul class="space-y-3">
           {quickLinks.map((link) => (
             <li>
@@ -47,7 +51,8 @@ const quickLinks = [
                 href={link.href}
                 class="text-warm-400 hover:text-terracotta-400 transition-colors"
               >
-                {link.label}
+                <span data-lang="en">{link.label.en}</span>
+                <span data-lang="es">{link.label.es}</span>
               </a>
             </li>
           ))}
@@ -56,7 +61,10 @@ const quickLinks = [
 
       <!-- Contact -->
       <div>
-        <h3 class="text-lg font-semibold text-white mb-4">{t.footer.connect[lang]}</h3>
+        <h3 class="text-lg font-semibold text-white mb-4">
+          <span data-lang="en">{t.footer.connect.en}</span>
+          <span data-lang="es">{t.footer.connect.es}</span>
+        </h3>
         <ul class="space-y-3 text-warm-400">
           <li>
             <a
@@ -77,7 +85,8 @@ const quickLinks = [
             </a>
           </li>
           <li class="text-warm-500">
-            {t.contact.location[lang]}
+            <span data-lang="en">{t.contact.location.en}</span>
+            <span data-lang="es">{t.contact.location.es}</span>
           </li>
         </ul>
       </div>
@@ -87,15 +96,17 @@ const quickLinks = [
     <div class="mt-12 pt-8 border-t border-warm-800">
       <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
         <p class="text-warm-500 text-sm">
-          &copy; {currentYear} Laura Vicente. {t.common.allRightsReserved[lang]}.
+          &copy; {currentYear} Laura Vicente. <span data-lang="en">{t.common.allRightsReserved.en}</span><span data-lang="es">{t.common.allRightsReserved.es}</span>.
         </p>
         <div class="flex items-center gap-4 text-warm-500 text-sm">
           <a href="/about" class="hover:text-terracotta-400 transition-colors">
-            {t.nav.about[lang]}
+            <span data-lang="en">{t.nav.about.en}</span>
+            <span data-lang="es">{t.nav.about.es}</span>
           </a>
           <span class="text-warm-700">|</span>
           <a href="/contact" class="hover:text-terracotta-400 transition-colors">
-            {t.nav.contact[lang]}
+            <span data-lang="en">{t.nav.contact.en}</span>
+            <span data-lang="es">{t.nav.contact.es}</span>
           </a>
         </div>
       </div>

@@ -40,19 +40,19 @@ const formatDateEs = (date: Date) =>
           <svg class="w-4 h-4 mr-1 group-hover:-translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
           </svg>
-          <span data-lang-en>{t.backToBlog.en}</span>
-          <span data-lang-es class="hidden">{t.backToBlog.es}</span>
+          <span data-lang="en">{t.backToBlog.en}</span>
+          <span data-lang="es">{t.backToBlog.es}</span>
         </a>
 
         <!-- Post header -->
         <header class="mb-10">
           <time class="text-sm text-warm-500 font-medium">
-            <span data-lang-en>{formatDate(post.data.date)}</span>
-            <span data-lang-es class="hidden">{formatDateEs(post.data.date)}</span>
+            <span data-lang="en">{formatDate(post.data.date)}</span>
+            <span data-lang="es">{formatDateEs(post.data.date)}</span>
           </time>
           <h1 class="mt-2 mb-4">
-            <span data-lang-en>{post.data.title}</span>
-            <span data-lang-es class="hidden">{post.data.titleEs || post.data.title}</span>
+            <span data-lang="en">{post.data.title}</span>
+            <span data-lang="es">{post.data.titleEs || post.data.title}</span>
           </h1>
           {post.data.image && (
             <img

@@ -18,7 +18,7 @@ const credentialsEn = [
 const credentialsEs = [
   'Oficiante de Bodas Certificada (NJ)',
   'Bilingüe (inglés/español)',
-  'Formacion en Bellas Artes',
+  'Formación en Bellas Artes',
   'Creativa Cultural y Anfitriona de Eventos',
 ];
 ---
@@ -50,15 +50,15 @@ const credentialsEs = [
           <div class="order-1 lg:order-2 text-center lg:text-left">
             <h1 class="text-warm-900">
               <span data-lang="en">{t.pageTitle.en}</span>
-              <span data-lang="es" class="hidden">{t.pageTitle.es}</span>
+              <span data-lang="es">{t.pageTitle.es}</span>
             </h1>
             <p class="mt-6 text-xl text-warm-700 leading-relaxed">
               <span data-lang="en">{t.intro.en}</span>
-              <span data-lang="es" class="hidden">{t.intro.es}</span>
+              <span data-lang="es">{t.intro.es}</span>
             </p>
             <p class="mt-4 text-warm-600 leading-relaxed">
               <span data-lang="en">{t.bio.en}</span>
-              <span data-lang="es" class="hidden">{t.bio.es}</span>
+              <span data-lang="es">{t.bio.es}</span>
             </p>
           </div>
         </div>
@@ -71,7 +71,7 @@ const credentialsEs = [
         <div class="text-center mb-12">
           <h2>
             <span data-lang="en">{t.credentials.en}</span>
-            <span data-lang="es" class="hidden">{t.credentials.es}</span>
+            <span data-lang="es">{t.credentials.es}</span>
           </h2>
           <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         </div>
@@ -95,7 +95,7 @@ const credentialsEs = [
             );
           })}
         </div>
-        <div class="grid sm:grid-cols-2 gap-4 hidden" data-lang="es">
+        <div class="grid sm:grid-cols-2 gap-4" data-lang="es">
           {credentialsEs.map((credential, index) => {
             const colors = ['terracotta', 'gold', 'sage', 'terracotta'];
             const color = colors[index % colors.length];
@@ -122,12 +122,12 @@ const credentialsEs = [
       <div class="container-narrow mx-auto text-center">
         <h2>
           <span data-lang="en">{t.approach.en}</span>
-          <span data-lang="es" class="hidden">{t.approach.es}</span>
+          <span data-lang="es">{t.approach.es}</span>
         </h2>
         <div class="mt-4 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
         <p class="mt-8 text-lg text-warm-700 leading-relaxed max-w-2xl mx-auto">
           <span data-lang="en">{t.approachText.en}</span>
-          <span data-lang="es" class="hidden">{t.approachText.es}</span>
+          <span data-lang="es">{t.approachText.es}</span>
         </p>
 
         <div class="mt-12 grid md:grid-cols-3 gap-8">
@@ -139,11 +139,11 @@ const credentialsEs = [
             </div>
             <h3 class="mt-4 text-lg font-semibold text-warm-900">
               <span data-lang="en">Heart-Centered</span>
-              <span data-lang="es" class="hidden">Centrada en el Corazón</span>
+              <span data-lang="es">Centrada en el Corazón</span>
             </h3>
             <p class="mt-2 text-warm-600 text-sm">
               <span data-lang="en">Every project begins with understanding what matters most to you</span>
-              <span data-lang="es" class="hidden">Cada proyecto comienza por entender lo que más te importa</span>
+              <span data-lang="es">Cada proyecto comienza por entender lo que más te importa</span>
             </p>
           </div>
 
@@ -155,11 +155,11 @@ const credentialsEs = [
             </div>
             <h3 class="mt-4 text-lg font-semibold text-warm-900">
               <span data-lang="en">Culturally Rich</span>
-              <span data-lang="es" class="hidden">Culturalmente Rica</span>
+              <span data-lang="es">Culturalmente Rica</span>
             </h3>
             <p class="mt-2 text-warm-600 text-sm">
               <span data-lang="en">Blending Spanish heritage with American experiences</span>
-              <span data-lang="es" class="hidden">Combinando herencia española con experiencias americanas</span>
+              <span data-lang="es">Combinando herencia española con experiencias americanas</span>
             </p>
           </div>
 
@@ -171,11 +171,11 @@ const credentialsEs = [
             </div>
             <h3 class="mt-4 text-lg font-semibold text-warm-900">
               <span data-lang="en">Artistically Authentic</span>
-              <span data-lang="es" class="hidden">Auténticamente Artística</span>
+              <span data-lang="es">Auténticamente Artística</span>
             </h3>
             <p class="mt-2 text-warm-600 text-sm">
               <span data-lang="en">Creating with intention, beauty, and meaning</span>
-              <span data-lang="es" class="hidden">Creando con intención, belleza y significado</span>
+              <span data-lang="es">Creando con intención, belleza y significado</span>
             </p>
           </div>
         </div>
@@ -187,16 +187,16 @@ const credentialsEs = [
       <div class="container-narrow mx-auto text-center">
         <h2 class="text-white text-3xl md:text-4xl font-serif">
           <span data-lang="en">Let's Connect</span>
-          <span data-lang="es" class="hidden">Conectemos</span>
+          <span data-lang="es">Conectemos</span>
         </h2>
         <p class="mt-4 text-sage-100 text-lg max-w-2xl mx-auto">
           <span data-lang="en">I'd love to hear about your project, event, or creative vision. Let's make something beautiful together.</span>
-          <span data-lang="es" class="hidden">Me encantaría escuchar sobre tu proyecto, evento o visión creativa. Hagamos algo hermoso juntos.</span>
+          <span data-lang="es">Me encantaría escuchar sobre tu proyecto, evento o visión creativa. Hagamos algo hermoso juntos.</span>
         </p>
         <div class="mt-8">
           <Button href="/contact" variant="outline" size="lg" class="border-white text-white hover:bg-white hover:text-sage-600">
             <span data-lang="en">{common.getInTouch.en}</span>
-            <span data-lang="es" class="hidden">{common.getInTouch.es}</span>
+            <span data-lang="es">{common.getInTouch.es}</span>
           </Button>
         </div>
       </div>
@@ -205,19 +205,3 @@ const credentialsEs = [
 
   <Footer lang="en" />
 </Layout>
-
-<script>
-  function initLanguage() {
-    const lang = localStorage.getItem('lang') || 'en';
-    document.querySelectorAll('[data-lang]').forEach((el) => {
-      const elLang = el.getAttribute('data-lang');
-      if (elLang === lang) {
-        el.classList.remove('hidden');
-      } else {
-        el.classList.add('hidden');
-      }
-    });
-  }
-  initLanguage();
-  document.addEventListener('astro:page-load', initLanguage);
-</script>

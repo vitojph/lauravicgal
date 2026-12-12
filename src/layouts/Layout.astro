@@ -67,6 +67,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravic
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Dancing+Script:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <!-- Initialize language before first paint to prevent English flash -->
+    <script is:inline>
+      (function() {
+        const savedLang = localStorage.getItem('lang') || 'en';
+        document.documentElement.setAttribute('data-lang', savedLang);
+        document.documentElement.lang = savedLang;
+      })();
+    </script>
   </head>
   <body class="min-h-screen flex flex-col">
     <slot />
@@ -82,16 +90,6 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravic
           }
         });
       }
-    </script>
-
-    <!-- Language toggle script -->
-    <script is:inline>
-      // Initialize language from localStorage or default to 'en'
-      (function() {
-        const savedLang = localStorage.getItem('lang') || 'en';
-        document.documentElement.setAttribute('data-lang', savedLang);
-        document.documentElement.lang = savedLang;
-      })();
     </script>
   </body>
 </html>
