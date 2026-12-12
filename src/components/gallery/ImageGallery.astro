@@ -1,4 +1,5 @@
 ---
+import OptimizedImage from '../common/OptimizedImage.astro';
 import { translations, type Language } from '../../i18n/translations';
 
 interface Props {
@@ -6,7 +7,7 @@ interface Props {
   showFilters?: boolean;
 }
 
-const { lang = 'en', showFilters = true } = Astro.props;
+const { showFilters = true } = Astro.props;
 const t = translations.gallery;
 
 // Placeholder images for the gallery
@@ -34,12 +35,12 @@ const placeholderImages = [
 ];
 
 const filters = [
-  { key: 'all', label: t.filterAll[lang] },
-  { key: 'ceremonies', label: t.filterCeremonies[lang] },
-  { key: 'art-workshops', label: t.filterArtWorkshops[lang] },
-  { key: 'custom-artwork', label: t.filterCustomArtwork[lang] },
-  { key: 'cultural-events', label: t.filterCulturalEvents[lang] },
-  { key: 'dream-events', label: t.filterDreamEvents[lang] },
+  { key: 'all', label: t.filterAll },
+  { key: 'ceremonies', label: t.filterCeremonies },
+  { key: 'art-workshops', label: t.filterArtWorkshops },
+  { key: 'custom-artwork', label: t.filterCustomArtwork },
+  { key: 'cultural-events', label: t.filterCulturalEvents },
+  { key: 'dream-events', label: t.filterDreamEvents },
 ];
 
 const aspectClasses = {
@@ -71,7 +72,8 @@ const categoryColors = {
               : 'bg-warm-100 text-warm-700 hover:bg-warm-200'
           }`}
         >
-          {filter.label}
+          <span data-lang="en">{filter.label.en}</span>
+          <span data-lang="es" class="hidden">{filter.label.es}</span>
         </button>
       ))}
     </div>
@@ -88,12 +90,19 @@ const categoryColors = {
           data-lightbox-trigger
           data-lightbox-src={image.src}
           data-lightbox-alt={image.alt || ''}
-          data-lightbox-group={`gallery-${lang}`}
+          data-lightbox-group="gallery"
           aria-label={`View ${image.alt || image.category}`}
           class={`group relative block w-full text-left cursor-pointer ${aspectClasses[image.aspect as keyof typeof aspectClasses]} rounded-xl overflow-hidden bg-gradient-to-br ${categoryColors[image.category as keyof typeof categoryColors]} shadow-md hover:shadow-xl transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2`}
         >
           {image.src ? (
-            <img src={image.src} alt={image.alt || ''} class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src={image.src}
+              alt={image.alt || ''}
+              widths={[400, 720, 1080]}
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              loading="lazy"
+              class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
           ) : (
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="text-center p-4">

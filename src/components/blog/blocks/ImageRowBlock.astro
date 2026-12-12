@@ -1,4 +1,6 @@
 ---
+import OptimizedImage from '../../common/OptimizedImage.astro';
+
 interface Props {
   images: { image: string; alt?: string }[];
   caption?: string;
@@ -11,7 +13,14 @@ const { images, caption, postTitle } = Astro.props;
 <figure>
   <div class="image-row" style={`--row-count: ${images.length}`}>
     {images.map((item) => (
-      <img src={item.image} alt={item.alt || postTitle} loading="lazy" />
+      <OptimizedImage
+        src={item.image}
+        alt={item.alt || postTitle}
+        widths={[320, 640]}
+        sizes="(max-width: 768px) 50vw, 384px"
+        loading="lazy"
+        class="w-full h-full"
+      />
     ))}
   </div>
   {caption && <figcaption>{caption}</figcaption>}

@@ -5,6 +5,7 @@ import Footer from '../components/common/Footer.astro';
 import Hero from '../components/home/Hero.astro';
 import ServicesPreview from '../components/home/ServicesPreview.astro';
 import Button from '../components/common/Button.astro';
+import OptimizedImage from '../components/common/OptimizedImage.astro';
 import Testimonials from '../components/home/Testimonials.astro';
 import Lightbox from '../components/gallery/Lightbox.astro';
 import { translations } from '../i18n/translations';
@@ -46,7 +47,14 @@ const t = translations;
             aria-label="View Ceremony in Las Vegas"
             class="relative aspect-square w-full rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2"
           >
-            <img src="/images/laura-lv-alley.jpg" alt="Ceremony in Las Vegas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-lv-alley.jpg"
+              alt="Ceremony in Las Vegas"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
             <span class="absolute right-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 rounded-full bg-warm-900/80 p-2 text-white shadow" aria-hidden="true">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14zm0-10v6m-3-3h6" />
@@ -63,7 +71,14 @@ const t = translations;
             aria-label="View Workshop table"
             class="relative aspect-square w-full rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2"
           >
-            <img src="/images/workshop-table.jpg" alt="Workshop table" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/workshop-table.jpg"
+              alt="Workshop table"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
             <span class="absolute right-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 rounded-full bg-warm-900/80 p-2 text-white shadow" aria-hidden="true">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14zm0-10v6m-3-3h6" />
@@ -80,7 +95,14 @@ const t = translations;
             aria-label="View Laura painting"
             class="relative aspect-square w-full rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2"
           >
-            <img src="/images/laura-paintaing.jpg" alt="Laura painting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-paintaing.jpg"
+              alt="Laura painting"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
             <span class="absolute right-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 rounded-full bg-warm-900/80 p-2 text-white shadow" aria-hidden="true">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14zm0-10v6m-3-3h6" />
@@ -97,7 +119,14 @@ const t = translations;
             aria-label="View Laura Arnic workshop"
             class="relative aspect-square w-full rounded-xl overflow-hidden group hover:shadow-lg transition-shadow cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta-500 focus-visible:ring-offset-2"
           >
-            <img src="/images/laura-arnic-workshop.png" alt="Laura Arnic workshop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <OptimizedImage
+              src="/images/laura-arnic-workshop.png"
+              alt="Laura Arnic workshop"
+              widths={[320, 640]}
+              sizes="(max-width: 768px) 50vw, 25vw"
+              loading="lazy"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
             <span class="absolute right-2.5 bottom-2.5 opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-200 rounded-full bg-warm-900/80 p-2 text-white shadow" aria-hidden="true">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M11 18a7 7 0 100-14 7 7 0 000 14zm0-10v6m-3-3h6" />

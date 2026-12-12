@@ -1,0 +1,72 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/common/Header.astro';
+import Footer from '../components/common/Footer.astro';
+import Button from '../components/common/Button.astro';
+import { translations } from '../i18n/translations';
+
+const common = translations.common;
+---
+
+<Layout
+  title="Page Not Found | Laura Vicente"
+  description="The page you were looking for could not be found on Laura Vicente's portfolio."
+>
+  <Header lang="en" />
+
+  <main id="main-content" tabindex="-1" class="flex-grow flex items-center watercolor-bg relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-12 -left-20 w-72 h-72 bg-terracotta-200/35 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-12 -right-20 w-80 h-80 bg-sage-200/35 rounded-full blur-3xl"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 bg-gold-200/20 rounded-full blur-3xl"></div>
+    </div>
+
+    <section class="section-padding w-full relative z-10">
+      <div class="container-narrow mx-auto text-center">
+        <p class="font-script text-4xl md:text-5xl text-terracotta-600 mb-3">404</p>
+        <h1 class="text-warm-900">
+          <span data-lang="en">This page has wandered off the canvas</span>
+          <span data-lang="es" class="hidden">Esta página se salió del lienzo</span>
+        </h1>
+        <div class="mt-6 w-24 h-1 bg-gradient-to-r from-terracotta-400 via-gold-400 to-sage-400 mx-auto rounded-full"></div>
+        <p class="mt-6 text-lg md:text-xl text-warm-600 max-w-xl mx-auto leading-relaxed">
+          <span data-lang="en">The link may be outdated or mistyped. Explore the gallery, read recent stories, or return home.</span>
+          <span data-lang="es" class="hidden">El enlace puede estar desactualizado o mal escrito. Explora la galería, lee las historias recientes o vuelve al inicio.</span>
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <Button href="/" variant="primary" size="lg">
+            <span data-lang="en">Back to Home</span>
+            <span data-lang="es" class="hidden">Volver al Inicio</span>
+          </Button>
+          <Button href="/gallery" variant="outline" size="lg">
+            <span data-lang="en">{common.viewGallery.en}</span>
+            <span data-lang="es" class="hidden">{common.viewGallery.es}</span>
+          </Button>
+          <Button href="/blog" variant="outline" size="lg">
+            <span data-lang="en">Visit Blog</span>
+            <span data-lang="es" class="hidden">Ir al Blog</span>
+          </Button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer lang="en" />
+</Layout>
+
+<script>
+  function initLanguage() {
+    const lang = localStorage.getItem('lang') || 'en';
+    document.querySelectorAll('[data-lang]').forEach((el) => {
+      const elLang = el.getAttribute('data-lang');
+      if (elLang === lang) {
+        el.classList.remove('hidden');
+      } else {
+        el.classList.add('hidden');
+      }
+    });
+  }
+  initLanguage();
+  document.addEventListener('astro:page-load', initLanguage);
+</script>

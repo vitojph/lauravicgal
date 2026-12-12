@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { optimizeOgImage } from '../utils/optimizeImage';
 
 interface Props {
   title?: string;
@@ -13,7 +14,10 @@ const {
   image = "/og-image.jpg"
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravicgal.art');
+const siteOrigin = Astro.site || 'https://lauravicgal.art';
+const canonicalURL = new URL(Astro.url.pathname, siteOrigin);
+const resolvedImagePath = image.startsWith('/images/') ? await optimizeOgImage(image) : image;
+const socialImageURL = new URL(resolvedImagePath, siteOrigin).toString();
 ---
 
 <!doctype html>
@@ -38,14 +42,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravic
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={image} />
+    <meta property="og:image" content={socialImageURL} />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
-    <meta property="twitter:image" content={image} />
+    <meta property="twitter:image" content={socialImageURL} />
 
     <!-- Google tag (gtag.js) -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-85JFJ4WT8S"></script>
@@ -56,9 +60,6 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravic
 
       gtag('config', 'G-85JFJ4WT8S');
     </script>
-
-    <!-- Netlify Identity Widget -->
-    <script is:inline src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -85,17 +86,29 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://lauravic
     </a>
     <slot />
 
-    <!-- Netlify Identity redirect -->
+    <!-- Load Netlify Identity Widget only when an identity token hash is present -->
     <script is:inline>
-      if (window.netlifyIdentity) {
-        window.netlifyIdentity.on("init", function(user) {
-          if (!user) {
-            window.netlifyIdentity.on("login", function() {
-              document.location.href = "/admin/";
+      (function() {
+        var hash = window.location.hash || '';
+        if (!/(invite|recovery|confirmation|email_change|access)_token=/.test(hash)) {
+          return;
+        }
+        var script = document.createElement('script');
+        script.src = 'https://identity.netlify.com/v1/netlify-identity-widget.js';
+        script.async = true;
+        script.onload = function() {
+          if (window.netlifyIdentity) {
+            window.netlifyIdentity.on('init', function(user) {
+              if (!user) {
+                window.netlifyIdentity.on('login', function() {
+                  document.location.href = '/admin/';
+                });
+              }
             });
           }
-        });
-      }
+        };
+        document.head.appendChild(script);
+      })();
     </script>
   </body>
 </html>
