@@ -6,7 +6,7 @@ image: /images/blog/whatsapp-image-2026-12-10-at-20.16.40.jpeg
 blocks:
   - type: image-row
     images:
-      - image: /images/blog/lauraspeech.png
+      - image: /images/blog/img_0521.jpg
       - image: /images/blog/laurahugtalita.jpg
   - type: text
     text: >-
