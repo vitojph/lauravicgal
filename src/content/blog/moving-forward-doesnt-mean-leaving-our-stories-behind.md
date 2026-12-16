@@ -6,8 +6,8 @@ image: /images/blog/whatsapp-image-2026-12-10-at-20.16.40.jpeg
 blocks:
   - type: image-row
     images:
-      - image: /images/blog/img_0525.jpg
-      - image: /images/blog/screenshot-2026-12-15-19.03.02.png
+      - image: /images/blog/lauraspeech.png
+      - image: /images/blog/laurahugtalita.jpg
   - type: text
     text: >-
       Some stories deserve to be heard. And sometimes, all it takes is a space
