@@ -33,6 +33,8 @@ blocks:
 
 
       Because moving forward doesn't mean leaving our stories behind. It means allowing them to take us somewhere new.
+  - type: image
+    image: /images/blog/screenshot-2026-12-15-19.03.02.png
 tags: []
 draft: false
 ---
