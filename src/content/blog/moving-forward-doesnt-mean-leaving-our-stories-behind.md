@@ -2,12 +2,12 @@
 title: Moving forward doesn't mean leaving our stories behind
 date: 2026-12-15
 description: Voices Forward TED-Style Talks by NWNT Speakers
-image: /images/blog/gemini_generated_image_zbu7qpzbu7qpzbu7.jpeg
+image: /images/blog/whatsapp-image-2026-12-10-at-20.16.40.jpeg
 blocks:
   - type: image-row
     images:
-      - image: /images/blog/img_0521.jpg
       - image: /images/blog/img_0525.jpg
+      - image: /images/blog/screenshot-2026-12-15-19.03.02.png
   - type: text
     text: >-
       Some stories deserve to be heard. And sometimes, all it takes is a space
